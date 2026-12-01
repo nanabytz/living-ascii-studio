@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Turn any image into living, animated, colourful ASCII art. Runs entirely in your browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+<title>Living ASCII Studio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body><main>
+<h1>Living ASCII Studio</h1>
+<p class="sub">Upload any picture and watch it turn into moving, colourful ASCII. Move your cursor over the art to disturb it.</p>
+<div class="stage" id="stage"><canvas id="cv"></canvas></div>
+<div class="panel">
+<div class="row">
+<label class="pri" style="flex-direction:row;padding:8px 12px;border-radius:8px;cursor:pointer;text-transform:none;font-size:15px;color:#fff">Upload image<input type="file" id="file" accept="image/*"></label>
+<button id="demo">Demo image</button><button id="pause">Pause</button><button id="copy">Copy as text</button><button id="save">Save PNG</button>
+<label class="chk"><input type="checkbox" id="inv"> Invert</label><span id="msg">Or drop an image onto the canvas.</span>
+</div>
+<label>Detail<input type="range" id="det" min="40" max="200" value="100"></label>
+<label>Speed<input type="range" id="spd" min="0" max="3" step=".1" value="1"></label>
+<label>Motion strength<input type="range" id="amt" min="0" max="3" step=".1" value="1"></label>
+<label>Contrast<input type="range" id="con" min=".6" max="2.2" step=".05" value="1.25"></label>
+<label>Characters<select id="ramp"><option value="classic">Classic</option><option value="code">Code</option><option value="blocks">Blocks</option><option value="dots">Dots</option><option value="binary">Binary</option></select></label>
+<label>Colour<select id="col"><option value="orig">Original (boosted)</option><option value="rainbow">Rainbow flow</option><option value="neon">Neon pulse</option><option value="matrix">Matrix green</option><option value="mono">Mono</option></select></label>
+<label>Motion<select id="mode"><option value="wave">Wave</option><option value="ripple">Ripple</option><option value="swirl">Swirl</option><option value="glitch">Glitch</option><option value="rain">Digital rain</option><option value="still">Shimmer only</option></select></label>
+</div>
+</main>
+<script src="js/app.js"></script>
+</body></html>
